@@ -1,0 +1,52 @@
+{
+  "artifact": "supply-chain-product-and-ledger",
+  "source": "sanitized public showcase example",
+  "hubRoutes": [
+    "/api/v1/supply-chain/products",
+    "/api/v1/supply-chain/blockchain/status"
+  ],
+  "nodeRole": "Supply-chain visibility and integrity context",
+  "productExample": {
+    "id": "prd_demo_001",
+    "name": "Battery Module Batch A17",
+    "description": "Demo battery component shipment tracked for provenance visibility.",
+    "origin": "Finland",
+    "category": "energy-storage",
+    "owner_id": "owner_demo_supplier",
+    "created_at": "2026-04-06T08:45:00Z"
+  },
+  "auditTrailExample": {
+    "events": [
+      {
+        "id": "evt_demo_1001",
+        "product_id": "prd_demo_001",
+        "from_party": "Nordic Cell Works",
+        "to_party": "Regional Assembly Plant",
+        "event_type": "transfer",
+        "location": "Turku",
+        "description": "Sanitized demo transfer event for public showcase.",
+        "timestamp": "2026-04-06T09:00:00Z",
+        "blockchain_hash": "sha256:redacted-demo-hash",
+        "blockchain_tx": "tx_demo_redacted",
+        "simulated": true
+      }
+    ],
+    "blockchain_status": {
+      "mode": "simulated",
+      "connected": true,
+      "network": "demo-ledger",
+      "provider": "redacted"
+    }
+  },
+  "safeToShow": [
+    "schema shape",
+    "audit trail concept",
+    "ledger status surface",
+    "dashboard integration"
+  ],
+  "keptPrivate": [
+    "full blockchain backend",
+    "real provider details",
+    "full node implementation"
+  ]
+}

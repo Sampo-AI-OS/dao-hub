@@ -1,0 +1,40 @@
+{
+  "artifact": "ethics-engine-evaluation-response",
+  "source": "sanitized public showcase example",
+  "hubRoute": "/api/v1/ethics/evaluations",
+  "nodeRole": "Governance ethics review and consensus context",
+  "example": {
+    "proposal_name": "Public AI Procurement Oversight Policy",
+    "recommendation": "review",
+    "overall_ethics_score": 0.684,
+    "gini_coefficient": 0.318,
+    "public_benefit_score": 0.711,
+    "evidence_quality_score": 0.655,
+    "bias_flags": [
+      {
+        "bias_type": "status_quo_bias",
+        "severity": "medium",
+        "description": "Proposal framing leans on current institutional defaults without fully quantifying alternative distributions."
+      }
+    ],
+    "reasoning_summary": {
+      "verdict_basis": "Public benefit clears minimum threshold, but supporting evidence should be broadened before automatic approval.",
+      "top_considerations": [
+        "benefits are distributed across multiple public groups",
+        "no single beneficiary block dominates the outcome",
+        "evidence package is credible but not yet exhaustive"
+      ]
+    }
+  },
+  "safeToShow": [
+    "response shape",
+    "reasoning fields",
+    "score semantics",
+    "dashboard-facing governance output"
+  ],
+  "keptPrivate": [
+    "agent implementation internals",
+    "consensus engine internals",
+    "full node source"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "artifact": "dres-environment-and-prediction",
+  "source": "sanitized public showcase example",
+  "hubRoutes": [
+    "/api/v1/digital-twin/dres/environment",
+    "/api/v1/digital-twin/dres/predictions",
+    "/api/v1/digital-twin/dres/devices",
+    "/api/v1/digital-twin/dres/orchestration"
+  ],
+  "serviceRole": "Operational energy and environment context for the Digital Twin area of DAO Hub",
+  "environmentExample": {
+    "weather": {
+      "wind_speed_mps": 14.2,
+      "temperature_c": 6.1,
+      "precipitation_mm": 11.4
+    },
+    "flood_risk": {
+      "level": "elevated",
+      "probability": 0.78,
+      "water_level_m": 7.8
+    },
+    "seismic": {
+      "activity_level": "normal"
+    }
+  },
+  "predictionExample": {
+    "solar_generation_kwh_forecast": 24.8,
+    "grid_outage_risk": 0.85,
+    "recommended_mode": "conservative-storage-priority"
+  },
+  "deviceSummaryExample": {
+    "battery_units": 1,
+    "battery_state_of_charge": 0.75,
+    "solar_arrays_online": 3,
+    "controller_status": "ready"
+  },
+  "safeToShow": [
+    "status payload shapes",
+    "environment summary cards",
+    "prediction summary cards",
+    "hub-level orchestration context"
+  ],
+  "keptPrivate": [
+    "optimization engine internals",
+    "predictive model internals",
+    "full microservice logic"
+  ]
+}

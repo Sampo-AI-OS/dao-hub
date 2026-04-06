@@ -1,0 +1,121 @@
+{
+  "project": "dao-hub",
+  "type": "public-safe-integration-manifest",
+  "purpose": "Show how selected downstream nodes and DRES services connect to DAO Hub without publishing full implementations.",
+  "entries": [
+    {
+      "component": "ethics-engine",
+      "category": "node",
+      "hubRoutes": [
+        "/api/v1/ethics/evaluations",
+        "/api/v1/ethics/audit",
+        "/api/v1/ethics/consensus/history",
+        "/api/v1/ethics/network/topology"
+      ],
+      "integrationRole": "Ethics review, audit visibility, consensus transparency",
+      "authPattern": "Hub-managed bearer token cache",
+      "publishableArtifacts": [
+        "response shapes",
+        "reasoning fields",
+        "UI fragments",
+        "screenshots"
+      ],
+      "keepPrivate": [
+        "agent internals",
+        "consensus engine implementation details",
+        "full downstream service code"
+      ]
+    },
+    {
+      "component": "supply-chain-audit-ledger",
+      "category": "node",
+      "hubRoutes": [
+        "/api/v1/supply-chain/products",
+        "/api/v1/supply-chain/blockchain/status"
+      ],
+      "integrationRole": "Product and ledger visibility inside governance workflows",
+      "authPattern": "Authenticated hub proxy",
+      "publishableArtifacts": [
+        "schema examples",
+        "status cards",
+        "map or route UI snapshots"
+      ],
+      "keepPrivate": [
+        "full ledger implementation",
+        "blockchain backend specifics",
+        "complete node deployment"
+      ]
+    },
+    {
+      "component": "markets-layer",
+      "category": "aggregated-node-surface",
+      "hubRoutes": [
+        "/api/v1/markets/energy/latest",
+        "/api/v1/markets/energy/history",
+        "/api/v1/markets/energy/optimize",
+        "/api/v1/markets/instruments",
+        "/api/v1/markets/esg/dashboard",
+        "/api/v1/markets/esg/compliance"
+      ],
+      "integrationRole": "Aggregate energy, market, and ESG signals in one dashboard surface",
+      "authPattern": "Mixed public reads and cached downstream auth",
+      "publishableArtifacts": [
+        "capability cards",
+        "sample response envelopes",
+        "dashboard screenshots"
+      ],
+      "keepPrivate": [
+        "trading strategy internals",
+        "high-value financial models",
+        "full node implementations"
+      ]
+    },
+    {
+      "component": "digital-twin-iot-bridge",
+      "category": "node",
+      "hubRoutes": [
+        "/api/v1/digital-twin/twins",
+        "/api/v1/digital-twin/anomalies",
+        "/api/v1/digital-twin/dashboard",
+        "/api/v1/digital-twin/semantic/concepts"
+      ],
+      "integrationRole": "Expose twin state, anomaly context, and semantic references through the hub",
+      "authPattern": "Hub-managed bearer token cache",
+      "publishableArtifacts": [
+        "telemetry schema examples",
+        "anomaly cards",
+        "panel screenshots"
+      ],
+      "keepPrivate": [
+        "full twin backend",
+        "detailed telemetry processing logic",
+        "full deployment topology"
+      ]
+    },
+    {
+      "component": "dres-services",
+      "category": "service-suite",
+      "hubRoutes": [
+        "/api/v1/digital-twin/dres/geothermal",
+        "/api/v1/digital-twin/dres/predictions",
+        "/api/v1/digital-twin/dres/optimize",
+        "/api/v1/digital-twin/dres/devices",
+        "/api/v1/digital-twin/dres/environment",
+        "/api/v1/digital-twin/dres/orchestration"
+      ],
+      "integrationRole": "Bring operational energy and environment context into the Digital Twin area of the hub",
+      "authPattern": "Hub-to-service reads without exposing the engines themselves",
+      "publishableArtifacts": [
+        "status payload shapes",
+        "device summaries",
+        "environment snapshots",
+        "screenshots"
+      ],
+      "keepPrivate": [
+        "optimization engine internals",
+        "orchestration internals",
+        "predictive model implementation details"
+      ]
+    }
+  ]
+}

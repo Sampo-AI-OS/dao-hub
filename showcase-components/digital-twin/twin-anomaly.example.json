@@ -1,0 +1,45 @@
+{
+  "artifact": "digital-twin-anomaly-summary",
+  "source": "sanitized public showcase example",
+  "hubRoutes": [
+    "/api/v1/digital-twin/twins",
+    "/api/v1/digital-twin/anomalies",
+    "/api/v1/digital-twin/dashboard",
+    "/api/v1/digital-twin/semantic/concepts"
+  ],
+  "nodeRole": "Industrial twin monitoring and anomaly visibility inside governance operations",
+  "twinExample": {
+    "id": 2,
+    "asset_name": "Wind Turbine WT-NE-004",
+    "asset_type": "wind-turbine",
+    "status": "warning",
+    "site": "Demo North Cluster",
+    "telemetry_records": 249
+  },
+  "anomalyExample": {
+    "anomaly_id": "anom_demo_2201",
+    "twin_id": 2,
+    "feature": "rotor_speed",
+    "current_value": 28.4,
+    "expected_range": "16.0-24.0",
+    "z_score": 2.9,
+    "severity": "high",
+    "detected_at": "2026-04-06T09:10:00Z"
+  },
+  "semanticConceptExample": {
+    "concept_id": "0173-1#02-AAV232#002",
+    "label": "Temperature",
+    "standard_family": "IEC CDD"
+  },
+  "safeToShow": [
+    "twin status shape",
+    "anomaly payload shape",
+    "semantic reference model",
+    "dashboard card content"
+  ],
+  "keptPrivate": [
+    "full telemetry processing logic",
+    "detailed twin backend",
+    "complete industrial integration stack"
+  ]
+}

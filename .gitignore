@@ -1,0 +1,48 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Environment variables
+.env
+*.env
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Alembic compiled
+alembic/versions/*.pyc
+
+# Build artefacts
+dist/
+build/
+*.egg-info/
+
+# Node
+src/node_modules/
+node_modules/
+
+# Frontend build
+src/dist/
+src/build/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/settings.json
+.idea/

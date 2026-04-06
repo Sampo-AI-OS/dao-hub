@@ -1,0 +1,45 @@
+{
+  "artifact": "markets-emerging-instrument-and-risk",
+  "source": "sanitized public showcase example",
+  "hubRoutes": [
+    "/api/v1/markets/instruments",
+    "/api/v1/markets/esg/dashboard"
+  ],
+  "nodeRole": "Aggregated market, portfolio, and ESG context in one hub surface",
+  "instrumentExample": {
+    "id": 21,
+    "symbol": "EMINFRA",
+    "name": "Emerging Infrastructure Basket",
+    "asset_class": "fund",
+    "sector": "infrastructure",
+    "last_price": 104.82,
+    "market_cap": 2480000000,
+    "currency": "USD"
+  },
+  "riskSummaryExample": {
+    "portfolio_id": 7,
+    "var_95": 0.041,
+    "var_99": 0.067,
+    "sharpe_ratio": 1.18,
+    "volatility": 0.124,
+    "beta": 0.91,
+    "calculated_at": "2026-04-06T08:55:00Z"
+  },
+  "esgDashboardCard": {
+    "site_name": "Northern Metals Pilot Site",
+    "esg_score": 72.4,
+    "compliance_status": "monitoring",
+    "highlight": "emissions trending downward in latest reporting window"
+  },
+  "safeToShow": [
+    "instrument schema",
+    "risk metric shape",
+    "aggregated card output",
+    "dashboard-facing composition"
+  ],
+  "keptPrivate": [
+    "trading strategy internals",
+    "full portfolio analytics engine",
+    "full downstream market node code"
+  ]
+}
