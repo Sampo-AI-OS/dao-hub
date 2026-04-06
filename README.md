@@ -23,6 +23,8 @@ The first of these public-safe samples are collected in `showcase-components/`, 
 
 Because this is an unusually large repository, it also includes a dedicated strategic companion document, `ECOSYSTEM_POTENTIAL.md`, explaining why DAO Hub functions as a flagship-style release within the broader Sampo AI OS ecosystem.
 
+To understand how the surrounding nodes should be positioned around DAO Hub over time, see `ECOSYSTEM_RELEASE_PATH.md`.
+
 ## Interface Snapshot
 
 DAO Hub login surface:
