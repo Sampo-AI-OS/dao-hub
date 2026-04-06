@@ -11,17 +11,17 @@
 ![Containers](https://img.shields.io/badge/containers-31%20running-brightgreen)
 ![Tests](https://img.shields.io/badge/tests-27%20passed-brightgreen)
 
-Laaja hajautetun autonomisen organisaation (DAO) hallinnointiinfrastruktuuri. Tämä public edition keskittyy hubiin, dashboardiin ja orkestrointikerrokseen.
+Large-scale decentralized autonomous organization infrastructure. This public edition focuses on the hub, the dashboard, and the orchestration layer.
 
-Järjestelmä yhdistää 11 erikoissolmua, 8 DRES-energiamikropalvelua ja IoT-digitaalisten kaksoisolioiden kerroksen — token-vesting, hallintoehdotukset, etiikka-AI, kultamarkkinat, uusiutuva energia, geopoliittinen riskianalyysi, toimitusketjukartta, teollisuuden digitaaliset kaksoisoliot, tulvahälytykset ja paljon muuta.
+The system brings together 11 specialized nodes, 8 DRES energy microservices, and an industrial IoT digital-twin layer covering token vesting, governance proposals, ethics AI, gold-market intelligence, renewable energy, geopolitical risk analysis, supply-chain visibility, digital twins, flood alerts, and more.
 
-Tämä portfoliohakemistossa oleva versio toimii kuratoituna public-edition-työkopiona. Julkiseen GitHub-julkaisuun ei ole tarkoitus viedä koko ekosysteemin kaikkea lähdekoodia sellaisenaan, vaan ensisijaisesti DAO Hubin oma governance- ja orchestration-kerros, dashboard, media, valittu arkkitehtuurinen konteksti sekä rajatut showcase-komponentit valituista nodeista.
+This portfolio copy is a curated public-edition working version. The goal of the GitHub release is not to publish the entire ecosystem source tree as-is, but to present DAO Hub's governance and orchestration layer, dashboard, media, selected architecture context, and carefully curated showcase components from selected nodes.
 
-Node-komponenttien osalta tavoite ei ole piilottaa kokonaisuutta, vaan näyttää sitä turvallisesti. Siksi valituista nodeista voidaan julkaista redaktoituja API-kontrakteja, skeemaesimerkkejä, käyttöliittymäfragmentteja, komponenttikuvauksia ja näyttökuvia ilman että koko taustamoottori tai korkean vivun toteutus tulee julkiseksi.
+For node components, the goal is not to hide the existence of the ecosystem but to present it safely. That is why selected nodes can be represented through redacted API contracts, schema examples, UI fragments, component descriptions, and screenshots without exposing the full engine or the highest-leverage implementation details.
 
-Ensimmäiset tällaiset public-safe makupalat on koottu kansioon `showcase-components/`, jossa näkyy sekä integraatiokartta että redaktoituja esimerkkipayload-muotoja node- ja DRES-yhteyksistä.
+The first of these public-safe samples are collected in `showcase-components/`, which includes both an integration map and redacted example payloads for node and DRES connections.
 
-Koska kyseessä on poikkeuksellisen laaja kokonaisuus, tälle repositoriolle on myös erillinen strateginen taustadokumentti `ECOSYSTEM_POTENTIAL.md`, joka avaa miksi DAO Hub toimii koko Sampo AI OS -ekosysteemin flagship-tyyppisenä julkaisuna.
+Because this is an unusually large repository, it also includes a dedicated strategic companion document, `ECOSYSTEM_POTENTIAL.md`, explaining why DAO Hub functions as a flagship-style release within the broader Sampo AI OS ecosystem.
 
 ## Interface Snapshot
 
@@ -44,7 +44,7 @@ If you want to evaluate this repository quickly as a portfolio flagship, use thi
 
 ## Media
 
-This repository includes public showcase media that helps make the ecosystem legible faster than code alone:
+This repository includes public showcase media that makes the ecosystem legible faster than code alone:
 
 - screenshots in `media/screenshots/`
 - walkthrough video in `media/video/DAO2.mp4`
@@ -56,117 +56,117 @@ For a fast strategic read across the most important public-safe node and DRES su
 
 ---
 
-## Ekosysteemi — 11 DAO-solmua
+## Ecosystem Overview — 11 DAO Nodes
 
-| # | Projekti-ID | Solmu | Portti | Kategoria |
-|---|-------------|-------|--------|-----------|
-| 1 | `opp_6765893d3f` | **DAO Governance Hub** (tämä) | 3080 / 8000 | Hallinto |
-| 2 | `opp_f435a1744f` | Multi-Agent AI Consensus + Ethics | 8006 | AI-konsensus |
-| 3 | `opp_185f7e93c0` | Emerging Market Analytics | 8002 | Rahoitus |
+| # | Project ID | Node | Port | Category |
+|---|------------|------|------|----------|
+| 1 | `opp_6765893d3f` | **DAO Governance Hub** (this repo) | 3080 / 8000 | Governance |
+| 2 | `opp_f435a1744f` | Multi-Agent AI Consensus + Ethics | 8006 | AI Consensus |
+| 3 | `opp_185f7e93c0` | Emerging Market Analytics | 8002 | Finance |
 | 4 | `opp_f863531d90` | Gold Market Intelligence | 8005 | Data Oracle |
-| 5 | `opp_e82d783afe` | Supply Chain Audit Ledger | 8003 | Toimitusketju |
+| 5 | `opp_e82d783afe` | Supply Chain Audit Ledger | 8003 | Supply Chain |
 | 6 | `opp_ed05caecd0` | Climate Governance AI | 8004 | ESG |
 | 7 | `opp_6e413bb7f7` | EITN Mining ESG Monitor | 8007 | ESG |
-| 8 | `opp_eb9c10fda1` | Renewable Energy Trading | 8001 | Energia |
+| 8 | `opp_eb9c10fda1` | Renewable Energy Trading | 8001 | Energy |
 | 9 | `opp_f6aaccf54a` | **Digital Twin IoT Bridge** | 8008 | Data Oracle / IoT |
-| 10 | `opp_2db957dba5` | Quantum Identity Protocol | 8009 | Identiteetti |
+| 10 | `opp_2db957dba5` | Quantum Identity Protocol | 8009 | Identity |
 | 11 | `opp_06ecdd1d8e` | Geopolitical Risk AI Scrambler | 8010 | Data Oracle |
 
 ---
 
 ## DRES — Dynamic Resilience Energy Suite
 
-8 erillistä energiamikropalvelua, omat Docker-kontit, Kafka-eventtiväylä:
+Eight separate energy microservices, their own Docker containers, and a Kafka event backbone:
 
-Public edition -huomio: DRES kuvataan tässä ekosysteemikontekstina. Koko sisäinen palvelulogiikka ei oletusarvoisesti kuulu GitHub-julkaisuun.
+Public edition note: DRES is documented here as ecosystem context. The full internal service logic is not part of the default GitHub release.
 
-Sama periaate koskee nodeja: julkiseen editioniin voidaan sisällyttää valikoituja showcase-viipaleita, mutta ei koko palvelukohtaista toteutusta.
+The same rule applies to nodes: the public edition can include selected showcase slices, but not the full service implementation of every connected system.
 
-| Palvelu | Portti | Tehtävä |
-|---------|--------|---------|
-| `dres-data-integration` | 8011 | Sää + tulvadata (78 % tulvariski, vedenkorkeus 7,8 m) |
-| `dres-microgrid-controller` | 8012 | Akku battery_01 (latautuu, 75 % varaus) |
-| `dres-predictive-analytics` | 8013 | ML-ennusteet: aurinkosähkö +24,8 kWh, verkkokatoriski 85 % |
-| `dres-dynamic-optimization` | 8014 | Optimointisuunnitelmien generointi |
-| `dres-geothermal-stability` | 8015 | PID-säätö: 74,95 MW tuotanto, 108 °C |
-| `dres-lorawan-integration` | 8016 | LoRaWAN IoT -sensorisillta |
-| `dres-audit-log` | 8017 | Tapahtumaloki |
-| `dres-orchestration` | 8018 | Suunnitelmien toteutus |
-| Kafka | 9092 | Eventtiväylä |
-| Zookeeper | — | Kafka-koordinaattori |
-| Redis | 6379 | DRES-välimuisti |
-
----
-
-## Digitaaliset kaksoisoliot — IoT Bridge (portti 8008)
-
-IEC 61360 / AAS-submodel -yhteensopiva silta, SQLite-tietokanta, JWT-autentikointi.
-
-| Twin | Asset | Telemetria | Aktiiviset hälytykset |
-|------|-------|-----------|----------------------|
-| 1 | Industrial Robot ARM-7X (KUKA) | 99 tietuetta | 8 (ylikuumeneminen, virhe-momentti) |
-| 2 | Wind Turbine WT-NE-004 (Vestas) | 249 tietuetta | 9 (myrsky 28,4 m/s, roottorin ylinopeus, tehopiikki) |
-| 3 | HVAC Unit HVAC-B2-03 (Carrier) | 145 tietuetta | 3 (kompressorin ylipaine 24,8 bar) |
-| 4 | Conveyor Belt CB-LINE-12 (Siemens) | 145 tietuetta | 3 (moottorin ylivirta 97 A, värähtely 11,82 mm/s²) |
-
-**Yhteensä: 638 telemetriatietuetta, 23 aktiivista hälytystä**
+| Service | Port | Role |
+|---------|------|------|
+| `dres-data-integration` | 8011 | Weather and flood data (78% flood risk, water level 7.8 m) |
+| `dres-microgrid-controller` | 8012 | Battery `battery_01` (charging, 75% state of charge) |
+| `dres-predictive-analytics` | 8013 | ML forecasts: solar +24.8 kWh, grid-outage risk 85% |
+| `dres-dynamic-optimization` | 8014 | Optimization-plan generation |
+| `dres-geothermal-stability` | 8015 | PID control: 74.95 MW output, 108 °C |
+| `dres-lorawan-integration` | 8016 | LoRaWAN IoT sensor bridge |
+| `dres-audit-log` | 8017 | Event log |
+| `dres-orchestration` | 8018 | Plan execution |
+| Kafka | 9092 | Event backbone |
+| Zookeeper | — | Kafka coordinator |
+| Redis | 6379 | DRES cache |
 
 ---
 
-## Dashboard — 8 välilehteä
+## Digital Twins — IoT Bridge (Port 8008)
+
+An IEC 61360 / AAS-submodel-compatible bridge with SQLite persistence and JWT authentication.
+
+| Twin | Asset | Telemetry | Active Alerts |
+|------|-------|-----------|---------------|
+| 1 | Industrial Robot ARM-7X (KUKA) | 99 records | 8 (overheating, torque fault) |
+| 2 | Wind Turbine WT-NE-004 (Vestas) | 249 records | 9 (storm at 28.4 m/s, rotor overspeed, power spike) |
+| 3 | HVAC Unit HVAC-B2-03 (Carrier) | 145 records | 3 (compressor overpressure at 24.8 bar) |
+| 4 | Conveyor Belt CB-LINE-12 (Siemens) | 145 records | 3 (motor overcurrent at 97 A, vibration at 11.82 mm/s²) |
+
+**Total: 638 telemetry records, 23 active alerts**
+
+---
+
+## Dashboard — 8 Tabs
 
 ### Metrics
-Reaaliaikaiset ekosysteemimittarit WebSocket-yhteydellä. TVL, Staking, Liquidity -aika-akselikuvaajat.
+Real-time ecosystem metrics over WebSocket connections. TVL, staking, and liquidity time-series views.
 
 ### Vesting
-Token vesting -automaatio. Aseta ehtoja joiden täyttyessä tokeneita vapautetaan automaattisesti. Tukee kaikkia operaattoreita (`>`, `<`, `>=`, `<=`, `==`, `!=`). Esimerkki: _"Kun TVL ylittää 5 M€, vapauta 10 000 DGT-tokenia"_.
+Token-vesting automation. Define conditions that release tokens automatically once thresholds are met. Supports all major operators (`>`, `<`, `>=`, `<=`, `==`, `!=`). Example: _"Release 10,000 DGT tokens when TVL exceeds EUR 5M."_
 
 ### Proposals
-DAO-hallintoehdotukset. Luo ehdotuksia, äänestä (`for` / `against` / `abstain`), aseta kvorumiraja. Järjestelmä ratkaisee tilan automaattisesti deadlinen jälkeen.
+DAO governance proposals. Create proposals, vote (`for` / `against` / `abstain`), define quorum thresholds, and let the system resolve status automatically after the deadline.
 
 ### Ethics
-Multi-Agent AI -etiikkamoottori (`opp_f435a1744f`, portti 8006). Gini-kerroin, laaja-alainen etiikka-analyysi, konsensushistoria. Klikkaa riviä nähdäksesi täyden analyysikertoimen.
+Multi-Agent AI ethics engine (`opp_f435a1744f`, port 8006). Gini coefficient, broad ethics analysis, and consensus history. Click a row to inspect the full analysis.
 
 ### Markets
-Nelitasoinen markkinavälilehti:
-- **Kulta** — Monte Carlo -ennuste, HFT-signaalihistoria, FRED-makroindikaattorit (`opp_f863531d90`)
-- **Energia** — Merit order -optimointi, uusiutuvan energian kauppa (`opp_eb9c10fda1`)
-- **Markkinat** — Kehittyvien markkinoiden analytiikka, portfoliot (`opp_185f7e93c0`)
-- **ESG** — EITN-kaivosalueiden ESG-raportti, CDP-rekisteri, päästödata (`opp_6e413bb7f7`)
+A four-layer market view:
+- **Gold** — Monte Carlo forecasting, HFT signal history, FRED macro indicators (`opp_f863531d90`)
+- **Energy** — merit-order optimization and renewable-energy trading (`opp_eb9c10fda1`)
+- **Markets** — emerging-market analytics and portfolios (`opp_185f7e93c0`)
+- **ESG** — mining-site ESG reporting, CDP registry, and emissions data (`opp_6e413bb7f7`)
 
 ### Ecosystem
-Kaikki 11 solmua visuaalisesti ryhmiteltyinä kategorioihin. Live-status, telemetriamittarit, expandable detail-panel.
+All 11 nodes grouped visually by category, with live status, telemetry indicators, and expandable detail panels.
 
 ### Supply Chain
-Geopoliittinen riskianalyysi ja toimitusketjumonitorointi:
-- **Kartta** — Interaktiivinen maailmankartta (react-simple-maps). 27 maan riskiluokitus värikoodattuna (vihreä → punainen). 7 aktiivista geopoliittista tapahtumaa markkereina. 7 toimitusketjureittiä kaarikuvioina, punainen = häiriintynyt.
-- **Tapahtumat** — Iran/Hormuz, Punainenmeri, Venäjä-Ukraina, Taiwan, ESMA-sääntely jne. Vakavuuspisteet 1–10, sektori-tagit, hintavaikutukset energia/osakkeet/rahti.
-- **Reitit** — Qatar LNG → Rotterdam, Saudi öljy → Italia, Singapore → Helsinki jne. Häiriöprosentti, lisäviive, uudelleenreitityssuositus.
-- **Uutiset** — AI-luokiteltu sentimentti, toimitusketjurelevanssi-score.
+Geopolitical risk analysis and supply-chain monitoring:
+- **Map** — interactive world map (`react-simple-maps`) with 27 country risk classifications, 7 active geopolitical event markers, and 7 supply-chain routes where red indicates disruption
+- **Events** — Iran/Hormuz, Red Sea, Russia-Ukraine, Taiwan, ESMA regulation, and similar events with severity scores, sector tags, and market-impact notes
+- **Routes** — Qatar LNG to Rotterdam, Saudi oil to Italy, Singapore to Helsinki, and others with disruption percentages, extra delay, and rerouting guidance
+- **News** — AI-tagged sentiment and supply-chain relevance scoring
 
 ### Digital Twin
-DRES-integraatiot + IoT digitaaliset kaksoisoliot neljällä alivälilehdellä:
-- **Twins** — Neljän teollisuusassetin live-tilakortti (Robot, Wind Turbine, HVAC, Conveyor Belt)
-- **Energy** — DRES-energiadashboard: akkukortti animoitulla varauspalilla, säädata, **tulvahälytys** (78 % riski), geoterminen PID-säätö, LoRaWAN-sensorit
-- **Anomalies** — Kaikki 23 aktiivista hälytystä taulukossa: ominaisuus, nykyarvo, odotettu alue, z-score, vakavuus
-- **Optimize** — DRES-optimointisuunnitelmat, orkestrointi, auditointiloki
+DRES integrations and industrial IoT digital twins across four subtabs:
+- **Twins** — live status cards for four industrial assets (Robot, Wind Turbine, HVAC, Conveyor Belt)
+- **Energy** — DRES energy dashboard with animated battery state, weather data, **flood alert** (78% risk), geothermal PID status, and LoRaWAN sensors
+- **Anomalies** — all 23 active alerts in a table with feature, current value, expected range, z-score, and severity
+- **Optimize** — DRES optimization plans, orchestration, and audit-log context
 
 ---
 
-## Arkkitehtuuri
+## Architecture
 
-```
+```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│  React 18 Dashboard  (Tailwind CSS, Recharts, react-simple-maps)            │
-│  Tabs: Metrics | Vesting | Proposals | Ethics | Markets | Ecosystem         │
-│         Supply Chain | Digital Twin                                         │
+│  React 18 Dashboard  (Tailwind CSS, Recharts, react-simple-maps)           │
+│  Tabs: Metrics | Vesting | Proposals | Ethics | Markets | Ecosystem        │
+│         Supply Chain | Digital Twin                                        │
 └────────────────────────────┬────────────────────────────────────────────────┘
                              │ HTTP / WebSocket
 ┌────────────────────────────▼────────────────────────────────────────────────┐
-│  FastAPI 0.115  /api/v1/    (DAO Hub — opp_6765893d3f, portti 8000)         │
-│  auth · metrics · vesting · tokens · proposals · audit · webhooks · ws     │
-│  ecosystem · ethics · gold · markets · georisk · supply-chain · digital-twin│
-│  slowapi rate-limiting · prometheus instrumentation                         │
+│  FastAPI 0.115  /api/v1/    (DAO Hub — opp_6765893d3f, port 8000)          │
+│  auth · metrics · vesting · tokens · proposals · audit · webhooks · ws    │
+│  ecosystem · ethics · gold · markets · georisk · supply-chain · digital-twin │
+│  slowapi rate limiting · prometheus instrumentation                        │
 └───┬──────────────────────────┬──────────────────────────────────────────────┘
     │ SQLAlchemy 2.0            │ redis-py
 ┌───▼──────┐             ┌─────▼──────┐
@@ -174,7 +174,7 @@ DRES-integraatiot + IoT digitaaliset kaksoisoliot neljällä alivälilehdellä:
 │    15    │             │ cache+pub  │
 └──────────┘             └────────────┘
     │
-    │   DAO Ecosystem Nodes (host.docker.internal)
+    │   DAO ecosystem nodes (host.docker.internal)
     ├── :8001  Renewable Energy Trading      (opp_eb9c10fda1)
     ├── :8002  Emerging Market Analytics     (opp_185f7e93c0)
     ├── :8003  Supply Chain Audit Ledger     (opp_e82d783afe)
@@ -182,17 +182,17 @@ DRES-integraatiot + IoT digitaaliset kaksoisoliot neljällä alivälilehdellä:
     ├── :8005  Gold Market Intelligence      (opp_f863531d90)
     ├── :8006  Multi-Agent AI Consensus      (opp_f435a1744f)
     ├── :8007  EITN Mining ESG Monitor       (opp_6e413bb7f7)
-    ├── :8008  Digital Twin IoT Bridge       (opp_f6aaccf54a)  ← SQLite / IEC 61360
+    ├── :8008  Digital Twin IoT Bridge       (opp_f6aaccf54a)  <- SQLite / IEC 61360
     ├── :8009  Quantum Identity Protocol     (opp_2db957dba5)
-    └── :8010  Geopolit. Risk AI Scrambler   (opp_06ecdd1d8e)
+    └── :8010  Geopolitical Risk AI Scrambler (opp_06ecdd1d8e)
     │
     │   DRES — Dynamic Resilience Energy Suite
-    ├── :8011  dres-data-integration         (sää + tulvadata)
-    ├── :8012  dres-microgrid-controller     (akku battery_01)
-    ├── :8013  dres-predictive-analytics     (ML-ennusteet)
-    ├── :8014  dres-dynamic-optimization     (optimointisuunnitelmat)
+    ├── :8011  dres-data-integration         (weather + flood data)
+    ├── :8012  dres-microgrid-controller     (battery battery_01)
+    ├── :8013  dres-predictive-analytics     (ML forecasts)
+    ├── :8014  dres-dynamic-optimization     (optimization plans)
     ├── :8015  dres-geothermal-stability     (PID 75 MW)
-    ├── :8016  dres-lorawan-integration      (IoT-sensorit)
+    ├── :8016  dres-lorawan-integration      (IoT sensors)
     ├── :8017  dres-audit-log
     ├── :8018  dres-orchestration
     └── :9092  Kafka + Zookeeper + Redis
@@ -200,46 +200,46 @@ DRES-integraatiot + IoT digitaaliset kaksoisoliot neljällä alivälilehdellä:
 
 ---
 
-## Teknologiastack
+## Technology Stack
 
-| Komponentti | Teknologia |
+| Component | Technology |
 |---|---|
 | Backend | FastAPI 0.115, Python 3.12 |
-| Tietokanta | PostgreSQL 15, SQLAlchemy 2.0, Alembic |
-| IoT Bridge DB | SQLite (IEC 61360 / AAS-submodels) |
-| Välimuisti / Realtime | Redis 7 (cache + pub/sub) — 2 instanssia |
-| Eventtiväylä | Apache Kafka + Zookeeper |
-| Autentikointi | JWT (python-jose), bcrypt, RBAC |
-| Tausta-ajastin | APScheduler 3.11 |
-| Webhook-turvallisuus | HMAC-SHA256 (httpx) |
-| Rate limiting | slowapi |
-| Lokitus | structlog (JSON) |
-| Monitorointi | Prometheus + Grafana |
+| Database | PostgreSQL 15, SQLAlchemy 2.0, Alembic |
+| IoT Bridge DB | SQLite (IEC 61360 / AAS submodels) |
+| Cache / Realtime | Redis 7 (cache + pub/sub), 2 instances |
+| Event Backbone | Apache Kafka + Zookeeper |
+| Authentication | JWT (`python-jose`), bcrypt, RBAC |
+| Background Scheduler | APScheduler 3.11 |
+| Webhook Security | HMAC-SHA256 (`httpx`) |
+| Rate Limiting | slowapi |
+| Logging | structlog (JSON) |
+| Monitoring | Prometheus + Grafana |
 | Frontend | React 18, Tailwind CSS 3, Recharts |
-| Kartta | react-simple-maps 3.0, topojson-client 3.1 |
-| Testit | pytest 8, SQLite in-memory, 27 testiä |
-| Konteinerit | Docker multi-stage, Docker Compose (3 compose-tiedostoa) |
+| Map Layer | react-simple-maps 3.0, topojson-client 3.1 |
+| Tests | pytest 8, SQLite in-memory, 27 tests |
+| Containers | Docker multi-stage, Docker Compose |
 
 ---
 
-## Käyttäjäroolit
+## User Roles
 
-| Rooli | Oikeudet |
+| Role | Permissions |
 |---|---|
-| `admin` | Kaikki toiminnot: käyttäjähallinta, tokenit, ehdotukset, webhookit, metriikat, audit |
-| `governor` | Metriikat, tokenit, ehdotukset, äänestys, vesting-arviointi |
-| `observer` | Vain luku: metriikat, tokenit, ehdotukset |
+| `admin` | All operations: user management, tokens, proposals, webhooks, metrics, audit |
+| `governor` | Metrics, tokens, proposals, voting, vesting evaluation |
+| `observer` | Read-only access to metrics, tokens, and proposals |
 
 ---
 
-## Pikaohje — Docker
+## Quick Start — Docker
 
-**Vaatimukset:** Docker Desktop asennettuna. Hubin oma stack voidaan ajaa tästä curated editionista. Osa proxy- ja ekosysteeminäkymistä on suunniteltu toimimaan rikkaammin silloin, kun sisäiset taustasolmut ovat käytettävissä erikseen.
+**Requirements:** Docker Desktop installed. The hub stack can be run directly from this curated edition. Some proxy and ecosystem views become richer when internal background nodes are available separately.
 
 ```bash
-cd opp_6765893d3f
 cp .env.example .env
-# Aseta JWT_SECRET: python -c "import secrets; print(secrets.token_hex(32))"
+# Set JWT_SECRET, for example:
+# python -c "import secrets; print(secrets.token_hex(32))"
 
 docker compose up --build -d
 ```
@@ -253,7 +253,7 @@ PROMETHEUS_PORT=19090
 GRAFANA_PORT=13001
 ```
 
-| Palvelu | Osoite |
+| Service | Address |
 |---|---|
 | Dashboard (React) | http://localhost:3080 |
 | Backend API + Swagger | http://localhost:8000/api/v1/docs |
@@ -261,59 +261,59 @@ GRAFANA_PORT=13001
 | Grafana | http://localhost:3001 (admin/admin) |
 
 ```bash
-docker compose down       # pysäytä
-docker compose down -v    # pysäytä ja poista datavolyymit
+docker compose down
+docker compose down -v
 ```
 
 ---
 
-## Ensimmäinen kirjautuminen
+## First Sign-In
 
 Public edition note: the default credentials below are demo defaults only and must be changed before any real deployment.
 
-| Käyttäjänimi | Salasana | Rooli |
+| Username | Password | Role |
 |---|---|---|
 | `admin` | `changeme` | admin |
 
 ---
 
-## Projektirakenne
+## Project Structure
 
-Alla on tämän siivotun public edition -työkopion pää­rakenne. Erilliset node- ja DRES-toteutukset on rajattu pois tästä kansiosta ja säilytetään sisäisesti erikseen.
+Below is the main structure of this cleaned public-edition working copy. Separate node and DRES implementations have been removed from this directory and are retained internally.
 
-```
-opp_6765893d3f/
-├── main.py                    # FastAPI-sovellus, lifespan, middleware
-├── config.py                  # Pydantic BaseSettings, kaikki solmu- ja DRES-URL:t
-├── database.py                # SQLAlchemy engine, Redis-client, health check
-├── auth.py                    # JWT, bcrypt, RBAC require_role()
-├── models.py                  # SQLAlchemy ORM -mallit (11 taulua)
-├── schemas.py                 # Pydantic request/response -skeemat
-├── tasks.py                   # APScheduler, vesting-arviointi, webhook-lähetys
-├── requirements.txt           # Pinned Python-riippuvuudet
-├── Dockerfile                 # Multi-stage backend-image
-├── Dockerfile.frontend        # Multi-stage frontend-image (nginx)
-├── docker-compose.yml         # 6 palvelua: app, db, redis, frontend, prometheus, grafana
-├── .env.example               # Ympäristömuuttujien malli
+```text
+dao-hub/
+├── main.py                    FastAPI application, lifespan, middleware
+├── config.py                  Pydantic settings, node and DRES URLs
+├── database.py                SQLAlchemy engine, Redis client, health check
+├── auth.py                    JWT, bcrypt, RBAC require_role()
+├── models.py                  SQLAlchemy ORM models (11 tables)
+├── schemas.py                 Pydantic request/response schemas
+├── tasks.py                   APScheduler, vesting evaluation, webhook dispatch
+├── requirements.txt           Pinned Python dependencies
+├── Dockerfile                 Multi-stage backend image
+├── Dockerfile.frontend        Multi-stage frontend image (nginx)
+├── docker-compose.yml         app, db, redis, frontend, prometheus, grafana
+├── .env.example               Environment-variable template
 ├── .dockerignore
 ├── .gitignore
 │
 ├── routers/
-│   ├── auth.py                # Rekisteröinti + kirjautuminen
-│   ├── metrics.py             # Ekosysteemimetriikat + Redis-cache
-│   ├── vesting.py             # Vesting-arviointi + historia
-│   ├── tokens.py              # Token CRUD + vesting-ehdot
-│   ├── proposals.py           # Hallintoehdotukset + äänestys
-│   ├── audit.py               # Muuttumaton audit-loki
-│   ├── webhooks.py            # Webhook-konfiguraatiot
-│   ├── ws.py                  # WebSocket reaaliaikaisille metriikoille
-│   ├── ecosystem.py           # Ekosysteemisolmujen hallinta
-│   ├── ethics.py              # Proxy → opp_f435a1744f (8006)
-│   ├── gold.py                # Proxy → opp_f863531d90 (8005)
-│   ├── markets.py             # Proxy → energia (8001), markkinat (8002), ESG (8007)
-│   ├── georisk.py             # Proxy → opp_06ecdd1d8e (8010)
-│   ├── supply_chain.py        # Proxy → opp_e82d783afe (8003)
-│   └── digital_twin.py        # Proxy → IoT Bridge (8008) + DRES (8011–8018)
+│   ├── auth.py                Registration and login
+│   ├── metrics.py             Ecosystem metrics and Redis cache
+│   ├── vesting.py             Vesting evaluation and history
+│   ├── tokens.py              Token CRUD and vesting conditions
+│   ├── proposals.py           Governance proposals and voting
+│   ├── audit.py               Immutable audit log
+│   ├── webhooks.py            Webhook configuration
+│   ├── ws.py                  WebSocket realtime metrics
+│   ├── ecosystem.py           Ecosystem node coordination
+│   ├── ethics.py              Proxy -> ethics node (8006)
+│   ├── gold.py                Proxy -> gold node (8005)
+│   ├── markets.py             Proxy -> energy (8001), markets (8002), ESG (8007)
+│   ├── georisk.py             Proxy -> geopolitical-risk node (8010)
+│   ├── supply_chain.py        Proxy -> supply-chain node (8003)
+│   └── digital_twin.py        Proxy -> IoT Bridge (8008) and DRES (8011-8018)
 │
 ├── alembic/
 │   ├── env.py
@@ -324,46 +324,47 @@ opp_6765893d3f/
 │   └── grafana/provisioning/datasources/prometheus.yml
 │
 ├── tests/
-│   ├── conftest.py            # Pytest-fixturet, SQLite in-memory
-│   ├── test_auth.py           # Rekisteröinti, JWT, RBAC (6 testiä)
-│   ├── test_metrics.py        # Metriikat, validointi (4 testiä)
-│   ├── test_vesting.py        # 6 operaattoria, historia (8 testiä)
-│   ├── test_proposals.py      # Ehdotukset, äänestys (5 testiä)
-│   └── test_webhooks.py       # Webhook CRUD, HMAC (4 testiä)
+│   ├── conftest.py            Pytest fixtures, SQLite in-memory
+│   ├── test_auth.py           Registration, JWT, RBAC (6 tests)
+│   ├── test_metrics.py        Metrics and validation (4 tests)
+│   ├── test_vesting.py        Six operators, history (8 tests)
+│   ├── test_proposals.py      Proposals and voting (5 tests)
+│   └── test_webhooks.py       Webhook CRUD, HMAC (4 tests)
 │
-└── src/                       # React-frontend (CRA)
+└── src/                       React frontend
     ├── package.json
     ├── tailwind.config.js
     ├── public/index.html
     └── src/
-        ├── App.js             # AuthContext, React Router v6
+        ├── App.js             AuthContext, React Router v6
         ├── index.js / index.css
         ├── components/
-        │   ├── Login.js       # Kirjautumislomake
-        │   ├── Dashboard.js   # Pääkomponentti, kaikki 8 tabsia (~2 200 riviä)
-        │   └── Ecosystem.js   # Solmukortti-grid, kategoriarypittely
+        │   ├── Login.js       Login form
+        │   ├── Dashboard.js   Main component with all 8 tabs
+        │   └── Ecosystem.js   Node-card grid and category grouping
         └── services/
-            └── api.js         # Axios-instanssi, 401-interceptor
+            └── api.js         Axios instance and 401 interceptor
 ```
 
 ---
 
-## Testit
+## Testing
 
 ```bash
 .venv\Scripts\pytest tests/ -v --tb=short
 ```
 
-Testit käyttävät SQLite in-memory -kantaa — ei vaadi PostgreSQL:ää tai Redisiä.
+Tests use an in-memory SQLite database and do not require PostgreSQL or Redis.
 
 ---
 
-## Webhook-integraatio
+## Webhook Integration
 
-Webhookit lähetetään HTTP POST -pyyntöinä HMAC-SHA256-allekirjoituksella headerissa `X-DAO-Signature`.
+Webhooks are sent as HTTP POST requests with an HMAC-SHA256 signature in the `X-DAO-Signature` header.
 
 ```python
-import hmac, hashlib
+import hmac
+import hashlib
 
 def verify_signature(payload: bytes, signature: str, secret: str) -> bool:
     expected = hmac.new(secret.encode(), payload, hashlib.sha256).hexdigest()
@@ -372,16 +373,16 @@ def verify_signature(payload: bytes, signature: str, secret: str) -> bool:
 
 ---
 
-## Tietoturva
+## Security
 
-- JWT-tokenit allekirjoitetaan HMAC-SHA256-algoritmilla (`JWT_SECRET`)
-- Salasanat hashataan bcrypt-algoritmilla
-- Webhook-kutsut allekirjoitetaan HMAC-SHA256-allekirjoituksella
-- Rate limiting slowapi:lla (estää brute force)
-- CORS rajattu `CORS_ORIGINS`-muuttujan perusteella
-- Non-root Docker-käyttäjä (`appuser`)
-- `.env`-tiedostoa ei commitoida (`.gitignore`)
+- JWT tokens are signed with HMAC-SHA256 via `JWT_SECRET`
+- passwords are hashed with bcrypt
+- webhook calls are signed with HMAC-SHA256
+- rate limiting is enforced through `slowapi`
+- CORS is restricted through `CORS_ORIGINS`
+- Docker runs as a non-root user (`appuser`)
+- `.env` is excluded from version control through `.gitignore`
 
 ---
 
-*A curated public edition developed within [Sampo AI OS](https://github.com/sampo-ai-os) — governance hub, dashboard, media, and ecosystem orchestration context.*
+*A curated public edition developed within [Sampo AI OS](https://github.com/Sampo-AI-OS) — governance hub, dashboard, media, and ecosystem orchestration context.*

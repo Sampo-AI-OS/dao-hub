@@ -1,68 +1,70 @@
 # SAMPO AI OS
-## Dao Governance Hub— White Paper v1.0
+## DAO Governance Hub — White Paper v1.0
 
-**Julkaisupäivä:** Huhtikuu 2026  
-**Versio:** 1.0  
-**Tekijä:** Sampo AI OS  
-**Luokitus:** Julkinen
-
----
-
-## Tiivistelmä
-
-DAO Hub on avoin hajautettu ekosysteemi, joka toteuttaa ajatuksen siitä, miltä globaali päätöksenteko voisi näyttää kun se rakennetaan alusta asti läpinäkyvyys, avoimuus ja mitattava etiikka edellä — ei hallinnollisena tai poliittisena prosessina, vaan teknologisena infrastruktuurina yhteistä hyvää varten.
-
-Ekosysteemi koostuu kymmenestä itsenäisestä mutta toisiinsa kytketystä solmusta. Jokainen solmu edustaa yhtä globaalisti relevanttia sektoria: energia, rahoitus, kaivostoiminta, ilmasto, toimitusketju, identiteetti, IoT-teollisuus, kultamarkkinat, kehittyvät markkinat ja moniagenttinen päätöksenteko. Yhdessä ne muodostavat infrastruktuurin, jossa tieto virtaa avoimesti, päätöslogiikka on julkisesti tarkastettavissa ja etiikan kynnysarvot ovat eksplisiittisiä — ei implisiittisiä.
+**Release Date:** April 2026  
+**Version:** 1.0  
+**Author:** Sampo AI OS  
+**Classification:** Public
 
 ---
 
-## 1. Filosofinen lähtökohta
+## Executive Summary
 
-### 1.1 Avoimuus rakenteellisena valintana
+DAO Hub is an open decentralized ecosystem that explores what global decision-making could look like when it is built from the ground up around transparency, openness, and measurable ethics, not as an administrative or political process, but as technological infrastructure for public benefit.
 
-Dao:n jokainen kerros — algoritmeista tietorakenteisiin, eettisistä kynnysarvoista API-dokumentaatioon — on suunniteltu niin, että kuka tahansa voi lukea, ymmärtää ja kyseenalaistaa sen toiminnan.
-
-Tämä ei ole läpinäkyvyys pelkkänä periaatteena. Se on tekninen arkkitehtuuri:
-
-- Päätöslogiikka on koodia, ei suljettujen kokouksien pöytäkirjoja
-- Etiikan kynnysarvot ovat numeerisia vakioita, ei tulkinnanvaraisia ohjeita
-- Jokainen tapahtuma kirjataan muuttumattomaan lokiin jota ei voi jälkikäteen muokata
-- Kaikki solmut tarjoavat avoimen REST API:n ja OpenAPI-dokumentaation
-
-### 1.2 Faktat päätösten perustana
-
-Järjestelmä on rakennettu yhden keskeisen periaatteen ympärille:
-
-> *Päätösten pitää perustua tilastoihin ja faktoihin. Ei politiikkaa, agendaa tai muuta kognitiivista vinoutumaa. Aina suuren yleisön hyötyä — ei muutaman suuren hyötyjän etua.*
-
-Tämä tarkoittaa käytännössä:
-
-**Gini-kerroin** mittaa hyötyjakauman tasa-arvoisuuden jokaisessa päätösehdotuksessa. Päätös, joka hyödyttää vain harvoja, ei läpäise etiikkasuodatinta riippumatta siitä kuinka hyvin se on perusteltu.
-
-**Evidenssin laatu** pisteytetään algoritmisesti. Heikko näyttö tarkoittaa automaattista hylkäystä — ei keskustelua siitä onko näyttö "riittävää".
-
-**Kognitiiviset vinoutumat** tunnistetaan koneellisesti: vahvistusharha, ankkurointiharha, status quo -harha, saatavuusharha ja auktoriteettiharha.
-
-### 1.3 Rawlsilainen oikeudenmukaisuus algoritmina
-
-John Rawlsin tietämättömyyden verhon ajatus — *"valitse yhteiskuntarakenne tietämättä omaa asemaasi siinä"* — on toteutettu matemaattisena funktiona:
-
-$$\text{Oikeudenmukaisuusindeksi} = 1 - \text{Gini}(\text{hyötyjakauma})$$
-
-Kynnysarvo: Gini ≤ 0.40. Tämän ylittävä päätösehdotus hylätään automaattisesti riippumatta muista ansioistaan. Heikoimmassa asemassa olevien suojelu ei ole harkintakysymys — se on sisäänrakennettu rajoite.
+The ecosystem consists of DAO Hub as the orchestration center plus ten connected domain nodes. Each node represents a globally relevant sector: energy, finance, mining, climate, supply chain, identity, industrial IoT, gold markets, emerging markets, and multi-agent decision-making. Together they form an infrastructure in which information flows openly, decision logic is inspectable, and ethical thresholds are explicit rather than implied.
 
 ---
 
-## 2. Ekosysteemin rakenne
+## 1. Philosophical Foundation
 
-Kymmenen solmua muodostavat yhden ekosysteemin. Jokainen solmu on itsenäinen palvelu, mutta niiden tuottama tieto ja analytiikka on suunniteltu virtaamaan solmujen välillä. DAO Hub toimii ekosysteemin orkestraattorina.
+### 1.1 Openness As A Structural Choice
 
-```
+Every layer of the DAO, from algorithms and data structures to ethical thresholds and API documentation, is designed so that anyone can read, understand, and challenge how it works.
+
+This is not transparency as a slogan. It is a technical architecture:
+
+- decision logic is code, not minutes from closed meetings
+- ethical thresholds are numerical constants, not vague guidance
+- every event is written into an immutable log that cannot be edited afterward
+- every node exposes a public REST API and OpenAPI documentation
+
+### 1.2 Facts As The Basis For Decisions
+
+The system is built around one core principle:
+
+> *Decisions should be based on statistics and facts, not politics, agenda, or cognitive bias. The benefit should accrue to the wider public, not only to a small group of winners.*
+
+In practice this means:
+
+**The Gini coefficient** measures the equality of the benefit distribution for every proposal. A decision that benefits only a narrow group fails the ethics filter regardless of how well it is argued.
+
+**Evidence quality** is scored algorithmically. Weak evidence means automatic rejection rather than debate about whether the evidence is "good enough."
+
+**Cognitive biases** are identified automatically: confirmation bias, anchoring bias, status quo bias, availability bias, and authority bias.
+
+### 1.3 Rawlsian Fairness As An Algorithm
+
+John Rawls's veil-of-ignorance idea, *"choose a social structure without knowing your own position inside it,"* is implemented as a mathematical function:
+
+$$
+	ext{Fairness Index} = 1 - \text{Gini}(\text{benefit distribution})
+$$
+
+Threshold: Gini $\le 0.40$. Any proposal above that threshold is rejected automatically regardless of other merits. Protecting the least-advantaged is not discretionary; it is an embedded constraint.
+
+---
+
+## 2. Ecosystem Structure
+
+Ten domain nodes plus DAO Hub form one ecosystem. Each node is an independent service, but the information and analytics they produce are designed to flow between nodes. DAO Hub acts as the ecosystem orchestrator.
+
+```text
                     ┌─────────────────────────────────┐
-                    │         DAO HUB  #1              │
-                    │   Ekosysteemin ohjauskeskus      │
-                    │   Governance · Token Vesting     │
-                    │   Audit Log · Webhook · WS       │
+                    │         DAO HUB  #1             │
+                    │   Ecosystem control center      │
+                    │   Governance · Token Vesting    │
+                    │   Audit Log · Webhook · WS      │
                     └──────────────┬──────────────────┘
                                    │
      ┌──────────┬──────────┬───────┴────────┬──────────┬──────────┐
@@ -86,330 +88,338 @@ Kymmenen solmua muodostavat yhden ekosysteemin. Jokainen solmu on itsenäinen pa
 
 ---
 
-## 3. Solmujen kuvaukset
+## 3. Node Descriptions
 
-### 3.1 DAO Hub — Governance-infrastruktuuri (Node #1)
+### 3.1 DAO Hub — Governance Infrastructure (Node #1)
 
-DAO Hub on ekosysteemin hallinnollinen ydin. Se ei tee päätöksiä itse — se tarjoaa infrastruktuurin, jonka päällä päätöksiä tehdään avoimesti ja jäljitettävästi.
+DAO Hub is the administrative core of the ecosystem. It does not make decisions by itself. It provides the infrastructure on top of which decisions are made openly and traceably.
 
-**Token Vesting -automaatio**  
-Ehtoihin perustuva token-vapautuslogiikka. Ehdot määritetään eksplisiittisesti: *"Kun TVL ylittää 5M, vapauta 10 000 DGT-tokenia"*. Logiikka suoritetaan tausta-ajastimella — ilman ihmiskäden väliintuloa.
+**Token Vesting Automation**  
+Condition-based token release logic. Conditions are defined explicitly, for example: *"When TVL exceeds 5M, release 10,000 DGT tokens."* The logic is executed by a background scheduler without manual intervention.
 
-**Governance-elinkaari**  
-Ehdotukset, äänestäminen, kvorumilogiikka ja automaattinen tilan ratkaisu. Kaikki vaiheet kirjataan muuttumattomaan `GovernanceEvent`-tapahtumalokiin.
+**Governance Lifecycle**  
+Proposals, voting, quorum logic, and automatic status resolution. Every phase is recorded in an immutable `GovernanceEvent` log.
 
-**Reaaliaikainen ekosysteeminäkymä**  
-WebSocket-pohjainen metriikavirta kaikista kymmenestä solmusta. Prometheus-metriikat ja Grafana-visualisointi.
+**Real-Time Ecosystem View**  
+WebSocket-based metric stream across the ecosystem, combined with Prometheus metrics and Grafana visualization.
 
-**HMAC-allekirjoitetut webhookit**  
-Ulkoiset järjestelmät voivat vastaanottaa HMAC-SHA256-allekirjoitettuja tapahtumailmoituksia. Jokainen webhook on kryptografisesti todennettavissa — vastaanottaja voi aina varmistaa tapahtuman aitouden.
+**HMAC-Signed Webhooks**  
+External systems can receive HMAC-SHA256-signed event notifications. Each webhook is cryptographically verifiable, so the receiver can confirm authenticity.
 
 ---
 
 ### 3.2 Multi-Agent AI Consensus + Ethics Engine (Node #2)
 
-Tämä solmu on ekosysteemin eettinen selkäranka. Se toteuttaa ajatuksen siitä, miltä algoritminen päätösetiikka näyttää käytännössä.
+This node is the ethical backbone of the ecosystem. It demonstrates what algorithmic decision ethics can look like in practice.
 
-**Ethics Engine -prosessi:**
+**Ethics Engine process:**
 
+```text
+Proposal arrives
+    │
+    ▼
+Evaluate evidence quality           -> reject if quality < 0.60
+    │
+    ▼
+Detect cognitive biases             -> mark detected biases
+    │
+    ▼
+Compute Gini coefficient            -> reject if Gini > 0.40
+    │
+    ▼
+Score public benefit                -> reject if benefit < 0.50
+    │
+    ▼
+DECISION: APPROVED / REJECTED + rationale
 ```
-Ehdotus saapuu
-    │
-    ▼
-Evidenssin laadun arviointi          → hylkää jos laatu < 0.60
-    │
-    ▼
-Kognitiivisten vinoutumien tunnistus → merkitsee löydetyt vinoutumat
-    │
-    ▼
-Gini-kertoimen laskenta              → hylkää jos Gini > 0.40
-    │
-    ▼
-Julkisen hyödyn pisteytys            → hylkää jos hyöty < 0.50
-    │
-    ▼
-PÄÄTÖS: HYVÄKSYTTY / HYLÄTTY + perustelut
-```
 
-**Käytännön esimerkit:**
+**Illustrative examples:**
 
-| Ehdotus | Gini | Julk. hyöty | Evidenssi | Päätös |
-|---------|------|-------------|-----------|--------|
-| Yritysveronalennus 15→5% | 0.59 | 0.21 | 0.45 | ❌ Hylätty |
-| Universaali terveydenhuolto | 0.04 | 0.96 | 0.88 | ✅ Hyväksytty |
+| Proposal | Gini | Public Benefit | Evidence | Decision |
+|---------|------|----------------|----------|----------|
+| Corporate tax cut 15→5% | 0.59 | 0.21 | 0.45 | Rejected |
+| Universal healthcare | 0.04 | 0.96 | 0.88 | Approved |
 
-**Konsensusalgoritmit:** Belief Propagation, RAFT, Byzantine Fault Tolerant (BFT)
+**Consensus algorithms:** Belief Propagation, RAFT, Byzantine Fault Tolerant (BFT)
 
-Useat agentit päättelevät itsenäisesti ja konsensus muodostuu algoritmisesti — ei äänienemmistöllä vaan matemaattisesti todistettuna sopimuksena.
+Multiple agents reason independently and consensus emerges algorithmically, not by simple majority vote but by mathematically grounded agreement.
 
 ---
 
 ### 3.3 Emerging Market Analytics (Node #3)
 
-Kehittyvien markkinoiden reaaliaikainen analytiikka. Portfolioriskimalli, maantieteellinen kattavuus 6 alueella. Tieto tästä solmusta syöttää Ethics Engineä kun arvioidaan globaalisti epätasa-arvoisia rahoitusehdotuksia.
+Real-time analytics for emerging markets, including portfolio risk modeling across six regions. Data from this node feeds the Ethics Engine when assessing globally unequal financial proposals.
 
 ---
 
 ### 3.4 Gold Market Intelligence (Node #4)
 
-Kullan markkinatiedustelu geopoliittisen riskikontekstin kanssa. Markkinatunnelman analyysi yhdistettynä geopoliittiseen riskimalliin tuottaa kontekstualisoitua tietoa, joka muuten jää yksittäisissä markkina-analyyseissä katvealueille.
+Gold-market intelligence with geopolitical risk context. Sentiment and market analysis are combined with geopolitical models to produce contextualized insights that ordinary market tools often miss.
 
 ---
 
 ### 3.5 Supply Chain Audit Ledger (Node #5)
 
-Toimitusketjun tapahtumien muuttumaton kirjaus. Jokainen toimittaja-arviointi ja compliance-tarkistus jää pysyvään lokiin. Järjestelmä tunnistaa automaattisesti poikkeamat ja voi käynnistää auditointiprosessin.
+An immutable log of supply-chain events. Every supplier review and compliance check leaves a permanent trace. The system can detect anomalies automatically and trigger audit workflows.
 
 ---
 
 ### 3.6 Climate Governance AI (Node #6)
 
-Ilmastodatan analysointi politiikkapäätösten tueksi. Päästövähennysehdotuksia evaluoidaan tieteellisen evidenssin pohjalta — ei poliittisen prioriteetin. Solmu tuottaa skenaarioanalyysiä, joka näyttää mitattavat vaikutukset eri politiikkavalinnoille ennen päätöstä.
+Climate-data analysis to support policy decisions. Emissions-reduction proposals are evaluated on scientific evidence rather than political preference. The node produces scenario analysis that makes the consequences of policy options measurable before a decision is made.
 
 ---
 
 ### 3.7 EITN Mining ESG Monitor (Node #7)
 
-Kaivostoiminnan ympäristö-, sosiaali- ja hallintovastuu (ESG) -seuranta. Tässä solmussa tieto ei ole vain raportteja — se on kryptografisesti varmennettu datavirta suoraan sensoreilta.
+Environmental, social, and governance monitoring for mining. Here, data is not just a reporting layer; it is a cryptographically verifiable sensor stream.
 
-**ESG-painotukset:**
-$$\text{ESG} = \text{Ympäristö} \times 0.50 + \text{Sosiaalinen} \times 0.30 + \text{Hallinto} \times 0.20$$
+**ESG weighting model:**
 
-**CDP-vaatimustenmukaisuus:** 18 tarkistuskohtaa. Ei subjektiivista arviointia — jokainen kohta on binäärinen tarkistus mitattaviin kynnysarvoihin.
+$$
+	ext{ESG} = \text{Environment} \times 0.50 + \text{Social} \times 0.30 + \text{Governance} \times 0.20
+$$
 
-**Blockchain-hashiketju sensoreille:**  
-Jokainen sensorilukema tallennetaan SHA-256-hashiketjuun. Yksittäistä lukemaa ei voi muuttaa rikkomatta koko ketjua. Tämä tekee ESG-raportoinnista kryptografisesti auditoitavaa — ei vain hallinnollisesti.
+**CDP compliance:** 18 checkpoints. No subjective interpretation; each item is a binary check against measurable thresholds.
 
-**Ennakoiva kunnossapito:**  
-Lineaarinen regressioanalyysi havaitsee trendejä sensoridatassa ja ennustaa kriittiset kynnysarvorikkomukset ennen niiden tapahtumista. Kittilä-pilotissa ennuste: rikkoutuminen 8.3 tunnin päässä.
+**Blockchain-style sensor hash chain:**  
+Each sensor reading is stored in a SHA-256 hash chain. A single reading cannot be modified without breaking the chain, making ESG reporting cryptographically auditable rather than merely administrative.
 
-**Pilottikohteet (Suomi):**
-- Kittilä Gold Mine — ESG: 64.28 / 100 (Hyvä), CDP: 88.89%
-- Kevitsa Nickel-Copper — ESG: 59.17 / 100 (Tyydyttävä)
-- Hannukainen Iron — ESG: 72.10 / 100 (Hyvä)
+**Predictive maintenance:**  
+Linear-regression analysis identifies trends in sensor data and forecasts critical threshold breaches before they occur. In the Kittilä pilot, predicted failure time was 8.3 hours away.
+
+**Pilot sites (Finland):**
+- Kittilä Gold Mine — ESG: 64.28 / 100 (Good), CDP: 88.89%
+- Kevitsa Nickel-Copper — ESG: 59.17 / 100 (Satisfactory)
+- Hannukainen Iron — ESG: 72.10 / 100 (Good)
 
 ---
 
 ### 3.8 Renewable Energy Trading (Node #8)
 
-Uusiutuvan energian kaupankäynnin automatisointi. Tuotannon ja kulutuksen reaaliaikainen tasapaino, automaattinen kaupankäyntilogiikka ja verkkovakauden seuranta.
+Automated renewable-energy trading. Real-time balancing between production and demand, automated trade logic, and grid-stability monitoring.
 
 ---
 
 ### 3.9 Digital Twin IoT Bridge (Node #9)
 
-Teollisten laitteiden digitaaliset kaksoset IEC CDD / AAS (Asset Administration Shell) IDTA-standardin mukaisesti. Tämä ei ole vain IoT-datankeruu — se on semanttisesti standardoitu teollinen malli jossa jokainen mittauspiste on kytketty kansainvälisesti tunnistettuun käsitemääritelmään.
+Industrial digital twins based on IEC CDD / AAS (Asset Administration Shell) standards. This is not only IoT ingestion; it is a semantically standardized industrial model in which each measurement point is connected to an internationally recognized concept definition.
 
-**Semanttiset IEC CDD -koodit:**
-- Lämpötila: `0173-1#02-AAV232#002`
-- Tärinä: `0173-1#02-AAV330#002`
-- 13 semanttista käsitettä yhteensä
+**Semantic IEC CDD codes:**
+- Temperature: `0173-1#02-AAV232#002`
+- Vibration: `0173-1#02-AAV330#002`
+- 13 semantic concepts in total
 
-**Z-score anomaliatunnistus:**
-$$z = \frac{x - \mu}{\sigma}$$
+**Z-score anomaly detection:**
 
-Kynnysarvot: z > 2.0 = medium, z > 2.5 = high, z > 3.0 = kriittinen
+$$
+z = \frac{x - \mu}{\sigma}
+$$
 
-**OPC-UA → AAS -semanttinen käännös:**  
-Teollisuuden OPC-UA -protokollalla saapuva data käännetään automaattisesti AAS-standardin mukaisiksi semanttisiksi entiteeteiksi. Sama sensoriarvo on sekä reaaliaikaisesti käyttökelpoinen että standardinmukainen pitkäaikaissäilytykseen.
+Thresholds: $z > 2.0$ = medium, $z > 2.5$ = high, $z > 3.0$ = critical
 
-**Tilan versiointi:**  
-Jokainen tilan muutos tallennetaan SHA-256-tiivisteellä. Laitteen koko historian voi todentaa kryptografisesti.
+**OPC-UA to AAS semantic translation:**  
+Industrial OPC-UA data is translated automatically into AAS-standard semantic entities. The same sensor value becomes both operationally useful in real time and standards-compliant for long-term retention.
 
-**Pilottilaitteet:** KUKA-teollisuusrobotti, Vestas-tuuliturbiini, Carrier HVAC, Siemens-kuljetin
+**State versioning:**  
+Every state change is stored with a SHA-256 digest. The full history of a device can be verified cryptographically.
+
+**Pilot assets:** KUKA industrial robot, Vestas wind turbine, Carrier HVAC, Siemens conveyor system
 
 ---
 
 ### 3.10 Quantum Identity Protocol (Node #10)
 
-Identiteettisolmu ratkaisee kaksi perustavanlaatuista ongelmaa tulevaisuuden kannalta: kvanttiturvallinen kryptografia ja yksityisyydensuojaa kunnioittava identiteetin todentaminen.
+The identity node addresses two future-critical problems: quantum-safe cryptography and privacy-preserving identity verification.
 
-**Post-kvanttikryptografia:**  
-NIST on julkaissut standardit kvanttiturvallisille algoritmeille. SAMPO AI OS toteuttaa ne kaikki:
+**Post-quantum cryptography:**  
+NIST has published standards for quantum-safe algorithms. Sampo AI OS implements a broad set of them:
 
-| Algoritmi | Standardi | Taso |
-|-----------|----------|------|
+| Algorithm | Standard | Level |
+|-----------|----------|-------|
 | Dilithium5 | NIST FIPS 204 (ML-DSA) | Level 5 |
 | FALCON1024 | NIST PQC Round 3 | Level 5 |
 | SPHINCS+-SHA256-256f | NIST FIPS 205 (SLH-DSA) | Level 5 |
 | KYBER1024 | NIST PQC Round 3 | Level 5 |
 
-Kaikki neljä on integroitu W3C DID (Decentralized Identifiers) -standardiin.
+All four are integrated with the W3C DID (Decentralized Identifiers) standard.
 
-**Zero-Knowledge Selective Disclosure:**  
-Henkilö voi todistaa identiteettinsä paljastamatta kaikkia tietojaan. Tämä on Pedersen-sitoumusten sovellus:
+**Zero-Knowledge selective disclosure:**  
+A person can prove identity attributes without disclosing every piece of personal data. This can be represented through a Pedersen-style commitment model:
 
-$$C = H(\text{arvo} \parallel \text{suola})$$
+$$
+C = H(\text{value} \parallel \text{salt})
+$$
 
-- Paljastettu: `nimi`, `kansalaisuus`, `yli_18` ✓
-- Piilotettu: `syntymäaika`, `osoite`, `henkilötunnus` → vain sitoumusarvo
+- Revealed: `name`, `nationality`, `over_18`
+- Hidden: `date_of_birth`, `address`, `national_id` -> only the commitment value is exposed
 
-Todentaja saa riittävästi tietoa päätöksen tekemiseen ilman että henkilön yksityisyys vaarantuu.
+The verifier gets enough information to make a decision without compromising privacy.
 
-**Sigma-protokolla haaste-vastausmenetelmällä:**  
-ZK-todistuksen voimassaolo varmistetaan kryptografisella haaste-vastauksella. Verifier ei opi mitään piilotetusta datasta mutta voi olla varma että se on olemassa ja oikein.
+**Sigma-protocol challenge-response:**  
+The validity of a zero-knowledge proof is verified through a cryptographic challenge-response process. The verifier learns nothing about the hidden data while still gaining assurance that it exists and is valid.
 
-**Blockchain-ankkurointi:**  
-Kaikki DID-dokumentit ja Verifiable Credentials ankkuroidaan SHA-256-lohkoketjuun. Identiteetin historia on muuttumaton.
+**Blockchain anchoring:**  
+All DID documents and Verifiable Credentials are anchored to a SHA-256 blockchain layer. Identity history becomes immutable.
 
 ---
 
-## 4. Tekninen avoimuus
+## 4. Technical Openness
 
-### 4.1 Avoin API kaikille solmuille
+### 4.1 Open API Across All Nodes
 
-Jokainen solmu tarjoaa:
-- **REST API** kaikkiin toimintoihin
-- **OpenAPI/Swagger -dokumentaatio** selaimessa
-- **WebSocket** reaaliaikadataan
-- **Prometheus-metriikat** solmukohtaiseen monitorointiin
+Each node provides:
+- **REST API** for all major functions
+- **OpenAPI / Swagger documentation** in the browser
+- **WebSocket** support for realtime data
+- **Prometheus metrics** for node-level monitoring
 
-Kaikki päätökset, pisteet ja tapahtumat ovat haettavissa API:n kautta. Mikään tieto ei ole piilotettu järjestelmän sisälle.
+All decisions, scores, and events are retrievable through APIs. Nothing essential is hidden inside the system.
 
-### 4.2 Muuttumaton tapahtumaloki
+### 4.2 Immutable Event Log
 
-```
+```text
 GovernanceEvent {
-  id:          yksilöivä tunniste
-  entity_type: tapahtumatyyppi  (ei voi muuttaa)
-  entity_id:   kohteen tunniste
-  action:      toimenpide
-  payload:     JSON-tieto       (ei voi muuttaa)
-  timestamp:   luomisaika       (ei voi muuttaa)
+  id:          unique identifier
+  entity_type: event type       (immutable)
+  entity_id:   target identifier
+  action:      operation
+  payload:     JSON payload     (immutable)
+  timestamp:   creation time    (immutable)
 }
 ```
 
-Loki on append-only. Ei DELETE-, ei UPDATE-operaatioita. Historia on pysyvä.
+The log is append-only. No `DELETE`, no `UPDATE`. History is permanent.
 
-### 4.3 Kryptografinen eheys kerros kerrokselta
+### 4.3 Cryptographic Integrity Layer By Layer
 
-| Mekanismi | Käyttökohde |
-|-----------|------------|
-| SHA-256 hashiketju | ESG-sensoridatan eheys (Node #7) |
-| SHA-256 tilaversiointi | IoT-kaksosen tila (Node #9) |
-| SHA-256 blockchain-ankkuri | DID:t ja Verifiable Credentials (Node #10) |
-| HMAC-SHA256 | Webhook-allekirjoitukset (Node #1) |
-| bcrypt | Salasanatiivisteet (kaikki solmut) |
-| JWT + RBAC | API-autentikaatio (kaikki solmut) |
+| Mechanism | Use Case |
+|-----------|----------|
+| SHA-256 hash chain | ESG sensor-data integrity (Node #7) |
+| SHA-256 state versioning | IoT twin state (Node #9) |
+| SHA-256 blockchain anchor | DIDs and Verifiable Credentials (Node #10) |
+| HMAC-SHA256 | Webhook signatures (Node #1) |
+| bcrypt | Password hashes (all nodes) |
+| JWT + RBAC | API authentication (all nodes) |
 
-### 4.4 Eksplisiittiset etiikan parametrit
+### 4.4 Explicit Ethics Parameters
 
-Ethics Enginen kynnysarvot eivät ole piilossa. Ne ovat koodimuuttujia jotka voidaan tarkastaa ja joiden muutokset näkyvät versionhallinnassa:
+The Ethics Engine thresholds are not hidden. They are code-level variables that can be inspected and versioned:
 
 ```python
 ETHICS_THRESHOLDS = {
-    "max_gini":              0.40,   # yli tämän = epätasa-arvoinen
-    "min_public_benefit":    0.50,   # alle tämän = ei yleistä etua
-    "min_evidence_quality":  0.60,   # alle tämän = heikko näyttö
+    "max_gini":             0.40,
+    "min_public_benefit":   0.50,
+    "min_evidence_quality": 0.60,
 }
 ```
 
-Nämä arvot ovat julkisia. Niihin voi ottaa kantaa. Ne voidaan muuttaa — mutta muutos on näkyvä, jäljitettävä ja perusteltava.
+These values are public, debatable, and changeable, but any change must remain visible, traceable, and justifiable.
 
 ---
 
-## 5. Tietoturva ja yksityisyys
+## 5. Security And Privacy
 
-### 5.1 Kvanttiturvallinen tulevaisuus
+### 5.1 A Quantum-Safe Future
 
-Nykyinen PKI-infrastruktuuri perustuu matemaattisiin ongelmiin joiden ratkaiseminen klassisilla tietokoneilla on käytännössä mahdotonta. Kvanttitietokoneet muuttavat tämän tilanteen. SAMPO AI OS on rakennettu kestämään tämä murros — kvanttiturvallinen kryptografia on ekosysteemin peruskerros, ei myöhemmin lisätty ominaisuus.
+Today's PKI infrastructure rests on mathematical problems that are effectively infeasible for classical computers to solve. Quantum computing changes that assumption. Sampo AI OS is designed to withstand that transition, making quantum-safe cryptography a foundational layer rather than an afterthought.
 
-### 5.2 Yksityisyys oletuksena
+### 5.2 Privacy By Default
 
-Zero-Knowledge Proofs mahdollistavat identiteetin todentamisen ilman henkilötietojen luovuttamista. Tämä on rakenteellinen valinta — ei lisäominaisuus. Järjestelmä on suunniteltu niin, että minimaalinen tietojen jakaminen on oletusarvo, ei poikkeus.
+Zero-Knowledge Proofs make it possible to verify identity without disclosing raw personal data. This is a structural choice, not an optional feature. The system is designed so that minimal data sharing is the default.
 
-### 5.3 Hajautettu identiteetti
+### 5.3 Decentralized Identity
 
-W3C DID -standardi tarkoittaa, että käyttäjä omistaa oman identiteettinsä. Identiteetti ei ole sidottu yhteen palveluntarjoajaan tai rekisteriin. `did:sampo:user001` on käyttäjän oma tunniste — ei palvelun myöntämä.
+The W3C DID standard means that users own their identity. Identity is not bound to a single provider or registry. `did:sampo:user001` is the user's identifier, not one granted by a centralized service.
 
 ---
 
-## 6. Infrastruktuuri
+## 6. Infrastructure
 
-### 6.1 Teknologiastack
+### 6.1 Technology Stack
 
-| Kerros | Teknologia | Perustelu |
-|--------|-----------|----------|
-| API-palvelin | FastAPI + Python 3.11 | Asynkroninen, OpenAPI automaattisesti |
-| Tietokanta | PostgreSQL 15 / SQLite | Täysi ACID, SQLAlchemy 2.0 ORM |
-| Cache & Pub/Sub | Redis 7 | Reaaliaikainen viestinvälitys |
-| Reverse proxy | nginx | HTTP/1.1 keepalive, proxy_buffering off |
-| Kontittaminen | Docker + Compose | Toistettava ympäristö |
-| Monitorointi | Prometheus + Grafana | Avoin metriikastandardi |
-| Skedulointi | APScheduler | Taustaprosessit |
+| Layer | Technology | Why |
+|-------|------------|-----|
+| API server | FastAPI + Python 3.11 | Async-first, OpenAPI generated automatically |
+| Database | PostgreSQL 15 / SQLite | Full ACID support, SQLAlchemy 2.0 ORM |
+| Cache & Pub/Sub | Redis 7 | Realtime messaging |
+| Reverse proxy | nginx | HTTP/1.1 keepalive, proxy buffering off |
+| Containerization | Docker + Compose | Repeatable environment |
+| Monitoring | Prometheus + Grafana | Open metrics standard |
+| Scheduling | APScheduler | Background workflows |
 
-### 6.2 Kaikki 10 solmua
+### 6.2 The 10 Domain Nodes
 
-| Solmu | Port | Node ID | Erikoisteknologia |
-|-------|------|---------|------------------|
+| Node | Port | Node ID | Specialty |
+|------|------|---------|-----------|
 | DAO Hub | 3080/8000 | #1 | PostgreSQL, Redis, Grafana, APScheduler |
 | Multi-Agent AI | 8006 | #2 | Ethics Engine, BFT, Belief Propagation |
-| Financial Analytics | 8002 | #3 | Portfolioanalyysi |
-| Gold Intelligence | 8005 | #4 | Geopoliittinen riskimalli |
+| Financial Analytics | 8002 | #3 | Portfolio analytics |
+| Gold Intelligence | 8005 | #4 | Geopolitical risk modeling |
 | Supply Chain | 8003 | #5 | Audit Ledger |
-| Climate Governance | 8004 | #6 | Ilmastopoliittinen skenaarioanalyysi |
-| EITN Mining ESG | 8007 | #7 | SHA-256 hashiketju, CDP 18-kohta, linreg |
-| Energy Trading | 8001 | #8 | Automaattikaupankäynti |
-| Digital Twin IoT | 8008 | #9 | AAS/IEC CDD, OPC-UA, Z-score, SHA-256 |
+| Climate Governance | 8004 | #6 | Climate-policy scenario analysis |
+| EITN Mining ESG | 8007 | #7 | SHA-256 hash chains, CDP 18-point checks, linear regression |
+| Energy Trading | 8001 | #8 | Automated trading |
+| Digital Twin IoT | 8008 | #9 | AAS/IEC CDD, OPC-UA, z-score, SHA-256 |
 | Quantum Identity | 8009 | #10 | Dilithium5, KYBER1024, ZKP, W3C DID |
 
 ---
 
-## 7. Kehityspolku
+## 7. Development Path
 
-### 7.1 Solmujen välinen suora integraatio
+### 7.1 Direct Inter-Node Integration
 
-Nykyiset solmut toimivat itsenäisesti yhteisen DAO Hub -rekisterin kautta. Seuraava askel on suorat data-integraatiot:
+The current nodes operate independently through a shared DAO Hub registry. The next step is direct data integration:
 
-- **ESG-data → Energy Trading:** Kaivoksen energiankulutus vaikuttaa suoraan energiakaupan optimointiin
-- **Quantum Identity → kaikki solmut:** Kaikki API-pyynnöt todennettavissa kvanttiturvallisesti
-- **Digital Twin anomaliat → Supply Chain:** IoT-poikkeamat laukaisevat automaattisen toimitusketjuauditoinnin
-- **Ethics Engine → DAO-äänestys:** Multi-Agent päätökset syötetään suoraan governance-prosessiin
+- **ESG data -> Energy Trading:** mining-energy consumption feeds directly into energy-trading optimization
+- **Quantum Identity -> all nodes:** all API requests become quantum-safe verifiable
+- **Digital Twin anomalies -> Supply Chain:** IoT anomalies trigger automatic supply-chain audits
+- **Ethics Engine -> DAO voting:** multi-agent decisions feed directly into governance workflows
 
-### 7.2 On-chain -ankkurointi
+### 7.2 On-Chain Anchoring
 
-Nykyinen blockchain-toteutus on solmukohtainen SHA-256-lohkosetti. Tulevaisuudessa ankkurointi ulottuu julkisiin lohkoketjuihin — jolloin ekosysteemin historia on todennettavissa globaalisti ilman luottamusta yksittäiseen operaattoriin.
+The current blockchain implementation is node-local and SHA-256-based. Future anchoring can extend to public blockchains, making ecosystem history globally verifiable without trusting a single operator.
 
-### 7.3 ZK-laajennukset kaikkiin solmuihin
+### 7.3 Zero-Knowledge Extensions Across The Ecosystem
 
-Zero-Knowledge Proofs laajenevat Quantum Identity -solmusta koko ekosysteemiin. ESG-raportti voidaan todistaa CDP-vaatimustenmukaiseksi paljastamatta yrityksen sisäistä raakadataa. Ilmastopäätös voidaan todistaa tieteeseen perustuvaksi paljastamatta proprietary malleja.
-
----
-
-## 8. Yhteenveto
-
-SAMPO AI OS on rakennelma siitä, mitä avoin ja edistyksellinen globaali infrastruktuuri voi olla.
-
-**Avoin** tarkoittaa tässä:
-- Päätöslogiikka on koodia — ei suljettu musta laatikko
-- Etiikan parametrit ovat eksplisiittisiä lukuja — ei tulkinnanvaraisia periaatteita
-- Kaikki tapahtumat ovat julkisesti haettavissa API:n kautta
-- Kryptografinen eheys tarkoittaa että historia ei voi muuttua jälkikäteen
-
-**Edistyksellinen** tarkoittaa:
-- Kvanttiturvallinen identiteetti jo nyt, ennen kuin kvanttiuhka on käytännöllinen
-- Semanttisesti standardoitu teollinen IoT IEC CDD -koodeilla
-- Zero-Knowledge Proofs yksityisyyden ja todentamisen yhdistämiseen
-- Byzantine Fault Tolerant konsensus joka kestää vihamielisiä toimijoita
-- Rawlsilainen oikeudenmukaisuus matemaattisena rajoitteena — ei retorisena periaatteena
-
-Kymmenen toimivaa solmua, yhteinen ethos, yksi infrastruktuuri.
+Zero-Knowledge Proofs can expand from the Quantum Identity node to the whole ecosystem. An ESG report can be proven CDP-compliant without exposing raw internal company data. A climate decision can be shown to be science-based without exposing proprietary models.
 
 ---
 
-## Liitteet
+## 8. Conclusion
 
-### A. API-dokumentaatio (Swagger UI)
+Sampo AI OS is a concrete proposal for what open and advanced global infrastructure can be.
 
-| Solmu | Osoite |
-|-------|--------|
+**Open** here means:
+- decision logic is code, not a closed black box
+- ethical parameters are explicit numbers, not vague principles
+- events are retrievable through public APIs
+- cryptographic integrity means history cannot be silently rewritten
+
+**Advanced** here means:
+- quantum-safe identity before the quantum threat becomes practical
+- semantically standardized industrial IoT with IEC CDD codes
+- Zero-Knowledge Proofs that combine privacy and verification
+- Byzantine Fault Tolerant consensus resistant to hostile actors
+- Rawlsian fairness as a mathematical constraint rather than a rhetorical slogan
+
+Ten working domain nodes, one orchestration center, one shared ethos, one infrastructure.
+
+---
+
+## Appendices
+
+### A. API Documentation (Swagger UI)
+
+| Node | Address |
+|------|---------|
 | DAO Hub | `http://localhost:8000/api/v1/docs` |
 | Multi-Agent AI | `http://localhost:8006/api/v1/docs` |
 | EITN Mining ESG | `http://localhost:8007/api/v1/docs` |
 | Digital Twin IoT | `http://localhost:8008/api/v1/docs` |
 | Quantum Identity | `http://localhost:8009/api/v1/docs` |
 
-### B. Keskeisiä lähteitä
+### B. Key References
 
 1. Rawls, J. (1971). *A Theory of Justice.* Harvard University Press.
 2. NIST (2024). *FIPS 204: Module-Lattice-Based Digital Signature Standard (ML-DSA).*
@@ -422,8 +432,8 @@ Kymmenen toimivaa solmua, yhteinen ethos, yksi infrastruktuuri.
 
 ---
 
-*SAMPO AI OS — Avoin infrastruktuuri yhteistä hyvää varten*
+*SAMPO AI OS — Open infrastructure for the public good*
 
-| Versio | Päivämäärä | Muutos |
-|--------|-----------|--------|
-| 1.0 | Huhtikuu 2026 | Ensijulkaisu |
+| Version | Date | Change |
+|---------|------|--------|
+| 1.0 | April 2026 | Initial public release |
