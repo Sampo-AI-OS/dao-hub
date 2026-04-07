@@ -1,12 +1,8 @@
 # DAO Governance Hub — Public Edition Scope
 
-This repository is a curated public edition of the DAO Governance Hub,
-developed within Sampo AI OS.
+This repository contains the DAO Governance Hub developed within Sampo AI OS.
 
-For this project, the public boundary is intentionally tighter than the current
-portfolio working copy. The GitHub edition should present the DAO Hub as an
-auditable governance and orchestration layer, not expose every underlying node,
-strategy module, or integration subsystem in full.
+The repository is centered on the governance hub itself: dashboard, orchestration layer, API surface, media, and ecosystem-facing architecture context.
 
 ---
 
@@ -22,7 +18,7 @@ The public edition should prove five things clearly:
 
 ---
 
-## Recommended Public Inclusion
+## Repository Focus
 
 ### Hub Core
 - FastAPI application shell: `main.py`, `config.py`, `database.py`, `auth.py`, `models.py`, `schemas.py`, `tasks.py`
@@ -41,16 +37,14 @@ The public edition should prove five things clearly:
 - public-safe diagrams, screenshots, and walkthrough media
 - selected sample scenarios or mock integration framing where they do not expose high-leverage internals
 
-### Selective Node Showcase Material
-- a curated `showcase-components/` layer may be included to represent selected node capabilities without restoring full node applications
-- suitable showcase material includes redacted API contracts, response shapes, schema examples, sanitized UI fragments, architecture cards, and component-level screenshots
-- each included showcase component should prove a capability while avoiding the full underlying engine, strategy logic, or deployment topology
+### Showcase Material
+- `showcase-components/` represents selected node capabilities through public-safe API contracts, response shapes, schema examples, UI fragments, architecture cards, and screenshots
 
 ---
 
-## Recommended Private Or Omitted Material
+## Repository Boundary
 
-The following material should not be shipped in the public GitHub edition unless it is substantially reduced or replaced with stubs:
+This repository is focused on the hub and its showcase layer. Downstream products and service suites are better represented in their own repositories.
 
 ### Full Downstream Node Implementations
 - `nodes/gold-intelligence/`
@@ -62,36 +56,26 @@ The following material should not be shipped in the public GitHub edition unless
 - `nodes/ethics-engine/`
 - other complete node applications that are independently valuable products rather than just hub glue
 
-### DRES Internal Service Logic
-- most of `dres/`, especially optimization, orchestration, predictive analytics, controller logic, and integration services
-- compose setups that reveal the full internal service topology beyond what is needed for a public showcase
+### DRES Service Suites
+- DRES is described here as ecosystem context rather than packaged as a full standalone service suite
 
-### High-Leverage Strategy And Specialized R&D
-- trading or signal-generation logic such as `nodes/gold-intelligence/hft/strategy.py`
-- advanced financial, predictive, or anomaly-detection internals where the implementation itself is part of the moat
-- quantum-safe identity internals, blockchain/chaincode code, multi-language cryptographic experiments, and startup/orchestration scripts
-- internal requirements, operations, and architecture documents inside node-specific `docs/` folders where they reveal product expansion logic or proprietary design detail
+### Specialized Node Logic
+- node-specific strategy engines, experimental components, and specialized service internals are better published through their own dedicated repositories when appropriate
 
-### Deployment And Environment Risk
+### Deployment And Environment
 - `.env` files containing real secrets
 - hardcoded production-like credentials or environment values
-- internal host mappings, service passwords, or deployment defaults that are broader than a minimal public demo needs
+- service passwords or deployment defaults beyond what a minimal public demo needs
 - `node_modules/`, Python `.venv/`, caches, generated artifacts, and other rebuildable outputs
 
-### Internal Business Material
-- internal planning and roadmap documents
-- sales strategy and opportunity framing files
-- blueprint source artifacts from the Sampo AI OS production pipeline
-- valuation and commercial analysis documents
-- debug history and internal fix summaries
+### Business And Planning Material
+- planning, roadmap, commercial, and production-pipeline documents are outside the scope of this repository
 
 ---
 
 ## Practical Publication Rule
 
-If a subdirectory can stand on its own as a separate product, service suite, or
-commercially reusable engine, it should default to private until deliberately
-curated for its own public release.
+If a subsystem stands on its own as a separate product or service suite, it is better presented through its own dedicated repository.
 
 For DAO Hub, this means the GitHub edition should center on:
 
@@ -100,8 +84,7 @@ For DAO Hub, this means the GitHub edition should center on:
 - the orchestration and API surface
 - the portfolio narrative, media, and white-paper framing
 
-It should not automatically include the full source of all linked ecosystem nodes.
-Instead, selected node capabilities can be represented through curated showcase components that are intentionally narrower than the original implementations.
+It should not automatically include the full source of all linked ecosystem nodes. Instead, selected node capabilities are represented through showcase components that keep the hub readable and focused.
 
 ---
 
@@ -116,7 +99,4 @@ Refer to `.env.example` for configurable placeholders only.
 
 ## Platform Origin
 
-This project was developed within Sampo AI OS, an autonomous multi-agent AI
-operating environment. The DAO Governance Hub is one product and orchestration
-layer within that broader system. The wider platform internals and the most
-commercially distinctive subsystem implementations remain private by design.
+This project was developed within Sampo AI OS, an autonomous multi-agent AI operating environment. The DAO Governance Hub is the governance and orchestration layer within that broader ecosystem.

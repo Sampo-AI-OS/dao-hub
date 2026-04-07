@@ -15,7 +15,7 @@ Large-scale decentralized autonomous organization infrastructure. This public ed
 
 The system brings together 11 specialized nodes, 8 DRES energy microservices, and an industrial IoT digital-twin layer covering token vesting, governance proposals, ethics AI, gold-market intelligence, renewable energy, geopolitical risk analysis, supply-chain visibility, digital twins, flood alerts, and more.
 
-This portfolio copy is a curated public-edition working version. The goal of the GitHub release is not to publish the entire ecosystem source tree as-is, but to present DAO Hub's governance and orchestration layer, dashboard, media, selected architecture context, and carefully curated showcase components from selected nodes.
+This repository presents DAO Hub's governance and orchestration layer, dashboard, media, architecture context, and selected showcase components from the surrounding ecosystem.
 
 For node components, the goal is not to hide the existence of the ecosystem but to present it safely. That is why selected nodes can be represented through redacted API contracts, schema examples, UI fragments, component descriptions, and screenshots without exposing the full engine or the highest-leverage implementation details.
 
@@ -24,6 +24,20 @@ The first of these public-safe samples are collected in `showcase-components/`, 
 Because this is an unusually large repository, it also includes a dedicated strategic companion document, `ECOSYSTEM_POTENTIAL.md`, explaining why DAO Hub functions as a flagship-style release within the broader Sampo AI OS ecosystem.
 
 To understand how the surrounding nodes should be positioned around DAO Hub over time, see `ECOSYSTEM_RELEASE_PATH.md`.
+
+## Published Satellite Repositories
+
+DAO Hub is no longer standing alone in the public portfolio. The surrounding public satellite set currently includes:
+
+- `dao-ethics-engine` — consensus and ethics reasoning node
+- `dao-supply-chain-ledger` — provenance and event-ledger node
+- `dao-digital-twin-bridge` — digital twin and telemetry node
+- `dao-emerging-market-analytics` — market and portfolio analytics node
+- `dao-mining-esg-monitor` — mining ESG and compliance node
+- `dao-renewable-energy-trading` — renewable energy market and trading node
+- `dao-geopolitical-risk-scrambler` — geopolitical intelligence and route-risk node
+
+This means Wave 1, Wave 2, and the first visible Wave 3 satellite are now publicly represented around DAO Hub.
 
 ## Interface Snapshot
 
@@ -80,7 +94,7 @@ For a fast strategic read across the most important public-safe node and DRES su
 
 Eight separate energy microservices, their own Docker containers, and a Kafka event backbone:
 
-Public edition note: DRES is documented here as ecosystem context. The full internal service logic is not part of the default GitHub release.
+DRES is documented here as ecosystem context. This repository focuses on the hub-facing architecture and interfaces rather than packaging every connected service in full.
 
 The same rule applies to nodes: the public edition can include selected showcase slices, but not the full service implementation of every connected system.
 
@@ -236,7 +250,7 @@ DRES integrations and industrial IoT digital twins across four subtabs:
 
 ## Quick Start — Docker
 
-**Requirements:** Docker Desktop installed. The hub stack can be run directly from this curated edition. Some proxy and ecosystem views become richer when internal background nodes are available separately.
+**Requirements:** Docker Desktop installed. The hub stack can be run directly from this repository. Some proxy and ecosystem views become richer when the surrounding node services are available separately.
 
 ```bash
 cp .env.example .env
@@ -281,7 +295,7 @@ Public edition note: the default credentials below are demo defaults only and mu
 
 ## Project Structure
 
-Below is the main structure of this cleaned public-edition working copy. Separate node and DRES implementations have been removed from this directory and are retained internally.
+Below is the main structure of the repository. The hub stays centered on governance, orchestration, dashboarding, and ecosystem-facing integration points.
 
 ```text
 dao-hub/
@@ -387,4 +401,4 @@ def verify_signature(payload: bytes, signature: str, secret: str) -> bool:
 
 ---
 
-*A curated public edition developed within [Sampo AI OS](https://github.com/Sampo-AI-OS) — governance hub, dashboard, media, and ecosystem orchestration context.*
+*Developed within [Sampo AI OS](https://github.com/Sampo-AI-OS) — governance hub, dashboard, media, and ecosystem orchestration context.*
